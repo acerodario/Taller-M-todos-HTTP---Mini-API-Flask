@@ -124,15 +124,15 @@ Se realizaron pruebas en **Postman** y **curl** para validar el funcionamiento d
 
 | Método | Resultado esperado | Estado |
 |:-------|:--------------------|:-------:|
-| GET | Lista todos los productos | ✅ |
-| POST | Crea un nuevo producto | ✅ |
-| PUT | Reemplaza el producto por ID | ✅ |
-| PATCH | Modifica parcialmente un producto | ✅ |
-| DELETE | Elimina un producto | ✅ |
-| OPTIONS | Muestra métodos permitidos | ✅ |
-| HEAD | Solo cabeceras sin cuerpo | ✅ |
-| TRACE | Probado con curl, devuelve 404 porque la ruta no existe, pero Flask sí recibió el método TRACE| ⚠️ |
-| CONNECT | Solo disponible mediante proxy (no en Flask) | ⚠️ |
+| GET | Lista todos los productos | Completo |
+| POST | Crea un nuevo producto | Completo |
+| PUT | Reemplaza el producto por ID | Completo |
+| PATCH | Modifica parcialmente un producto | Completo |
+| DELETE | Elimina un producto | Completo |
+| OPTIONS | Muestra métodos permitidos | Completo |
+| HEAD | Solo cabeceras sin cuerpo | Completo |
+| TRACE | Probado con `curl`; Flask recibió el método correctamente, devolviendo 404 al no existir la ruta| Completo |
+| CONNECT | Solo disponible mediante proxy (no en Flask) | Incompleto |
 
 ---
 
@@ -142,7 +142,7 @@ Las siguientes imágenes muestran las pruebas realizadas para cada método HTTP.
 Se encuentran en la carpeta `/img` del proyecto.
 
 ```
-📂 img/
+ img/
 ├── DELETE.png
 ├── GET.png
 ├── HEAD.png
@@ -155,7 +155,7 @@ Se encuentran en la carpeta `/img` del proyecto.
 
 ---
 
-## 🧩 7. Conclusiones
+##  7. Conclusiones
 
 - Los métodos HTTP permiten una **comunicación estandarizada** entre cliente y servidor.
 - En la arquitectura **REST**, su correcta aplicación es clave para mantener una API limpia y entendible.
@@ -164,7 +164,7 @@ Se encuentran en la carpeta `/img` del proyecto.
 
 ---
 
-## 📚 8. Referencias
+##  8. Referencias
 
 - [MDN Web Docs – Métodos HTTP](https://developer.mozilla.org/es/docs/Web/HTTP/Methods)
 - [RFC 7231 – HTTP/1.1 Semantics and Content](https://datatracker.ietf.org/doc/html/rfc7231)
